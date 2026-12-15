@@ -186,6 +186,7 @@ The chals below are listed with recommended ones first, then the rest in alphabe
 - [OWASP WebGoat](https://owasp.org/projects/webgoat) <img src="https://img.shields.io/badge/difficulty-beginner-green.svg"> <img src="https://img.shields.io/badge/style-offline-lightgrey.svg"> <img src="https://img.shields.io/badge/scoring-no-lightgrey.svg">
 - [OWASP WrongSecrets](https://wrongsecrets.herokuapp.com/) <img src="https://img.shields.io/badge/scoring-no-lightgrey.svg">
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+- [Ratchet Station](https://ratchetstation.dev/)
 - [SecDim](https://play.secdim.com/) <img src="https://img.shields.io/badge/cost-freemium-yellow.svg">
 - [Secure Code Game](https://github.com/skills/secure-code-game) <img src="https://img.shields.io/badge/style-offline-lightgrey.svg"> <img src="https://img.shields.io/badge/scoring-no-lightgrey.svg">
 - [Vulnweb](http://rest.vulnweb.com/)
