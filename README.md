@@ -236,6 +236,7 @@ The chals below are listed with recommended ones first, then the rest in alphabe
 - [ACE Responder](https://aceresponder.com/)
 - [Blue Team Labs Online](https://blueteamlabs.online/) <img src="https://img.shields.io/badge/cost-freemium-yellow.svg">
 - [CyberDefenders](https://cyberdefenders.org/) <img src="https://img.shields.io/badge/cost-freemium-yellow.svg">
+- [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test) <img src="https://img.shields.io/badge/scoring-no-lightgrey.svg">
 - [LetsDefend](https://app.letsdefend.io/) <img src="https://img.shields.io/badge/cost-freemium-yellow.svg">
 
 ### Unsorted
