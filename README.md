@@ -158,8 +158,10 @@ The chals below are listed with recommended ones first, then the rest in alphabe
 - [GPT Prompt Attack](https://gpa.43z.one)
 - [HackAPrompt](https://www.hackaprompt.com/)
 - [HackMerlin](https://hackmerlin.io/)
+- [KageX FreakLabs](https://labs.kagex.ai/) <img src="https://img.shields.io/badge/cost-freemium-yellow.svg">
 - [Prompt Airlines](https://promptairlines.com/)
 - [RedTeam Arena (self-hosted)](https://github.com/redteaming-arena/redteam-arena) <img src="https://img.shields.io/badge/style-offline-lightgrey.svg">
+- [SentinelGoat](https://kagex.ai/products/sentinelgoat)
 - [Tensor Trust](https://tensortrust.ai/)
 
 ### Mobile
