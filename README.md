@@ -264,6 +264,7 @@ Developing some core CS skills can be useful for security as well!
 - [Codewars](https://www.codewars.com/)
 - [Exercism](https://exercism.org/)
 - [HackerRank](https://www.hackerrank.com/)
+- [OnCallReady](https://oncallready.dev/) <img src="https://img.shields.io/badge/cost-freemium-yellow.svg"> <img src="https://img.shields.io/badge/scoring-no-lightgrey.svg">
 - [Protohackers](https://protohackers.com/)
 - [PyDéfis](https://pydefis.callicode.fr/) <img src="https://img.shields.io/badge/language-french-orange.svg">
 - [SadServers](https://sadservers.com/)
